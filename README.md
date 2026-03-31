@@ -2,7 +2,7 @@
 
 A simple reading list tracker built with vanilla HTML, CSS, and JavaScript. You'll use this project to practice a complete Git and GitHub workflow: branching, committing, merging, resolving conflicts, and reverting bad commits.
 
-> **Note:** A GitHub repository link will be provided by your instructor. Fork the repository before cloning.
+> **Fork before cloning:** Go to https://github.com/nobledesktop/claude-code-010-git-workflow and click **Fork** to create your own copy before following the steps below.
 
 ---
 
@@ -87,7 +87,7 @@ git checkout -b feature/dark-mode origin/feature/dark-mode
 If you used the default fork settings, your fork only has `main`. You'll need to add the original repository as a second remote called `upstream` and fetch the branch from there:
 
 ```bash
-git remote add upstream https://github.com/YOUR-ORG/REPO-NAME.git
+git remote add upstream https://github.com/nobledesktop/claude-code-010-git-workflow.git
 git fetch upstream
 git checkout -b feature/dark-mode upstream/feature/dark-mode
 ```
